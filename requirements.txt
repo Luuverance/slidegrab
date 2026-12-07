@@ -1,0 +1,7 @@
+keyboard
+mss>=10.2
+numpy
+opencv-python
+Pillow>=9.1
+PyAutoGUI
+pywin32
